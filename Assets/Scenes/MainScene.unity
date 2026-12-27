@@ -170,6 +170,20 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.742703, y: 1.9488579}
   m_EdgeRadius: 0
+--- !u!114 &87163092
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 87163086}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8116f9d4b4bae94399e53153cd30035, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  stationType: 2
+  cookingDuration: 5
 --- !u!1 &243960089 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3706588367558411698, guid: fa25053c1db5e6646bb8946add93c7e4, type: 3}
@@ -221,6 +235,20 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.9338737, y: 1.6586187}
   m_EdgeRadius: 0
+--- !u!114 &243960095
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 243960089}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8116f9d4b4bae94399e53153cd30035, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  stationType: 1
+  cookingDuration: 5
 --- !u!1 &262920719 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 3140173742680330668, guid: ab23eb438bf322a43b3f613ad8dcd4c1, type: 3}
@@ -1213,6 +1241,8 @@ GameObject:
   - component: {fileID: 854602419}
   - component: {fileID: 854602418}
   - component: {fileID: 854602423}
+  - component: {fileID: 854602424}
+  - component: {fileID: 854602425}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -1389,6 +1419,33 @@ CapsuleCollider2D:
   m_Offset: {x: -0.03316316, y: 0}
   m_Size: {x: 0.88367367, y: 1.3594847}
   m_Direction: 0
+--- !u!114 &854602424
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 854602416}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 117df01dafb6c6b43a1218ee0961bb97, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  interactionRadius: 1.2
+--- !u!114 &854602425
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 854602416}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e0a7235a034814f449a35e6c27c4400a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  items: []
+  currentItem: 
 --- !u!1 &1281691815 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 5366472173467851835, guid: 67e09b2c0f9dcbe4ca0fd1e29f9c5854, type: 3}
@@ -1481,6 +1538,20 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 2.0073938, y: 1.2774559}
   m_EdgeRadius: 0
+--- !u!114 &1419297782
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1419297776}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e8116f9d4b4bae94399e53153cd30035, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  stationType: 0
+  cookingDuration: 5
 --- !u!1 &1631401247
 GameObject:
   m_ObjectHideFlags: 0
@@ -1827,7 +1898,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3706588367558411698, guid: fa25053c1db5e6646bb8946add93c7e4, type: 3}
       propertyPath: m_Name
-      value: PrepCounter3
+      value: PrepCounter
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -1836,6 +1907,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 3706588367558411698, guid: fa25053c1db5e6646bb8946add93c7e4, type: 3}
       insertIndex: -1
       addedObject: {fileID: 243960092}
+    - targetCorrespondingSourceObject: {fileID: 3706588367558411698, guid: fa25053c1db5e6646bb8946add93c7e4, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 243960095}
   m_SourcePrefab: {fileID: 100100000, guid: fa25053c1db5e6646bb8946add93c7e4, type: 3}
 --- !u!1001 &1000362612802817459
 PrefabInstance:
@@ -1953,6 +2027,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6750006001306143260, guid: 775ea509f8e33fb419fb4be83f6cdb11, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1419297779}
+    - targetCorrespondingSourceObject: {fileID: 6750006001306143260, guid: 775ea509f8e33fb419fb4be83f6cdb11, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1419297782}
   m_SourcePrefab: {fileID: 100100000, guid: 775ea509f8e33fb419fb4be83f6cdb11, type: 3}
 --- !u!1001 &1845626253849935834
 PrefabInstance:
@@ -2250,6 +2327,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2027635067762393180, guid: 61d8ef0e38bbd2142ada5692f3e44b69, type: 3}
       insertIndex: -1
       addedObject: {fileID: 87163089}
+    - targetCorrespondingSourceObject: {fileID: 2027635067762393180, guid: 61d8ef0e38bbd2142ada5692f3e44b69, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 87163092}
   m_SourcePrefab: {fileID: 100100000, guid: 61d8ef0e38bbd2142ada5692f3e44b69, type: 3}
 --- !u!1001 &4590375588897008655
 PrefabInstance:
